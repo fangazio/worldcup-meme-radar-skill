@@ -1,0 +1,22 @@
+{
+  "sample_items": [
+    {
+      "title": "再看最后一场",
+      "source": "example",
+      "meme_score": 93,
+      "meaning": "吐槽球迷明明说不熬夜，最后还是看到凌晨。",
+      "why_funny": "它精准击中了世界杯期间上班族的自我欺骗。",
+      "chinese_version": "嘴上早睡，身体进加时赛。",
+      "tags": ["熬夜", "时差", "真球迷"]
+    },
+    {
+      "title": "VAR 一响，血压登场",
+      "source": "example",
+      "meme_score": 88,
+      "meaning": "吐槽 VAR 介入时球迷又紧张又崩溃。",
+      "why_funny": "VAR 往往把庆祝变成悬疑片。",
+      "chinese_version": "进球先别庆祝，等裁判给心脏判个结果。",
+      "tags": ["VAR", "裁判", "血压"]
+    }
+  ]
+}
